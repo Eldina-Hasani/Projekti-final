@@ -9,7 +9,7 @@
     position: fixed;
     width: 100%;
     padding: 10px 100px;
-    background-color: rgb(175, 8, 8);
+    background-color: rgb(27, 23, 23);
     display: flex;
     justify-content: space-between;
     align-items: left;
@@ -52,3 +52,10 @@
     width: 100%;
 }
 
+.logo img{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    margin-left: -35px;
+
+}
