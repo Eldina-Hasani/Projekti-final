@@ -10,17 +10,25 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: rgb(217, 206, 207) ;
+    background: url(bg2.jpg);
+    background-size: 100% auto;
+    flex-direction: column;
+    background-attachment: scroll;
+ 
     
 }
 
+
 .login{
+    display: flex;
     width:415px;
     height: auto;
     color: #fff;
-    background: rgb(91,15,24) ;
+    background: rgba(27, 23, 23, 0.803) ;
     border-radius: 15px;
     padding:50px 40px ;
+    flex-direction: column;
+    margin: 50px auto
     
 }
 
@@ -68,14 +76,14 @@ body{
     text-decoration: none;
 }
 
-.remember-forgot a::hover{
+.remember-forgot a:hover{
     text-decoration: underline;
 }
 
 .login .buton{
     width: 100%;
     height: 45px;
-    background:  rgb(27, 23, 23);
+    background: rgb(91,15,24,0.803);
     border: none;
     outline: none;
     border-radius: 40px;
@@ -98,6 +106,86 @@ body{
     font-weight: 600;
     
 }
-.login-link p a::hover{
+.login-link p a:hover{
     text-decoration: underline;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: white;
+}
+
+
+footer{
+    background-color:rgb(27, 23, 23) ;
+    padding-top: 50px;
+    margin-top: 140px;
+    width: 100%;
+    justify-content: space-between;
+}
+.footer-container{
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.footer{
+    width: 33.3%;
+}
+h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+.footer-cn p{
+    width:190px;
+    margin: auto;
+    padding: 7px;
+    text-align: left;
+}
+.footer-cn a{
+    width:190px;
+    margin: auto;
+    padding: 7px;
+}
+.listat a{
+    padding: 0;
+}
+.listat li{
+    width: auto;
+    text-align: left;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+}
+.listat li::before{
+    content: '';
+    position: absolute;
+    left: 50%;
+    top:100%;
+    width:0;
+    height: 2px;
+    background:rgb(91,15,24) ;
+    transition-duration:.5;
+
+}
+.listat li:hover::before{
+    width: 70px;
+}
+.bottom-bar{
+    background:rgb(91,15,24);
+    text-align: center;
+    padding:10px 0 ;
+    margin-top: 50px;
+}
+.bottom-bar p{
+    color:rgba(255, 255, 255, 0.803);
+    margin: 0;
+    font-size: 12px;
+    text-align: center;
 }
