@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(bg2.jpg);
+    background-size: 100% auto;
+    flex-direction: column;
+    background-attachment: scroll;
+ 
+    
+}
+
+.register{
+    display: flex;
+    width:415px;
+    height: auto;
+    color: #fff;
+    background: rgba(27, 23, 23, 0.803) ;
+    border-radius: 15px;
+    padding:50px 40px ;
+    flex-direction: column;
+    margin: 50px auto
+    
+}
+
+.register h1{
+    font-size: 35px;
+    text-align: center;
+}
+
+.register .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border-radius: 40px;
+    border: 2px solid rgba(255,255,255, .2);
+    font-size: 15px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder{
+    color: #fff;
+}
+.register .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px ;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input{
+    accent-color: #fff;
+    margin-right: 3px;
+
+}
+
+.remember-forgot a{
+    color:#fff;
+    text-decoration: none;
+}
+
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+
+.register .buton{
+    width: 100%;
+    height: 45px;
+    background: rgb(91,15,24,0.803);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #fff;
+  
+}
+
+.register .register-link{
+    font-size: 14px;
+    text-align:center;
+    margin-top: 20px;
+}
+.register-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    
+}
+.register-link p a:hover{
+    text-decoration: underline;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: white;
+}
+
+
+footer{
+    background-color:rgb(27, 23, 23) ;
+    padding-top: 50px;
+    margin-top: 5pxx;
+    width: 100%;
+    justify-content: space-between;
+}
+.footer-container{
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+   
+
+}
+
+.footer{
+    width: 33.3%;
+}
+h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+.footer-cn p{
+    display: block;
+    width:190px;
+    margin: auto;
+    padding: 7px;
+    text-align: left;
+}
+.footer-cn a{
+    display: block;
+    width:190px;
+    margin: auto;
+    padding: 7px;
+}
+.listat a{
+    padding: 0;
+}
+.listat li{
+    width: auto;
+    text-align: left;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+}
+.listat li::before{
+    content: '';
+    position: absolute;
+    left: 50%;
+    top:100%;
+    width:0;
+    height: 2px;
+    background:rgb(91,15,24) ;
+    transition-duration:.5;
+
+}
+.listat li:hover::before{
+    width: 70px;
+}
+.bottom-bar{
+    background:rgb(91,15,24);
+    text-align: center;
+    padding:10px 0 ;
+    margin-top: 50px;
+}
+.bottom-bar p{
+    color:rgba(255, 255, 255, 0.803);
+    margin: 0;
+    font-size: 12px;
+    text-align: center;
+}
