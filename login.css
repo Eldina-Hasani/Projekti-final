@@ -162,20 +162,7 @@ h2{
     padding: 7px;
     position: relative;
 }
-.listat li::before{
-    content: '';
-    position: absolute;
-    left: 50%;
-    top:100%;
-    width:0;
-    height: 2px;
-    background:rgb(91,15,24) ;
-    transition-duration:.5;
 
-}
-.listat li:hover::before{
-    width: 70px;
-}
 .bottom-bar{
     background:rgb(91,15,24);
     text-align: center;
