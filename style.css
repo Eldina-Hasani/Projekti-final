@@ -3,13 +3,14 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Times New Roman', Times, serif;
+    
 }
 
 .header{
     position: fixed;
     width: 100%;
     padding: 10px 100px;
-    background-color: rgb(27, 23, 23);
+    background-color: rgba(1, 1, 1, 0.29);
     display: flex;
     justify-content: space-between;
     align-items: left;
@@ -19,7 +20,7 @@
 }
 .logo{
     font-size: 30px;
-    color: black;
+    color: rgba(0, 0, 0, 0.244);
     font-weight: 600;
     text-decoration: none;
     margin-left: -35px;
@@ -32,9 +33,19 @@
     font-weight: 500;
     text-decoration: none;
     margin-left: 40px;
+    
    
    
 }
+.navbar{
+  display: relative;
+  justify-content: center; 
+  align-items: center;     
+  gap: 30px;               
+  padding: 16px 0;
+
+}
+
 
 .navbar a::before{
     content: '';
@@ -43,7 +54,7 @@
     left: 0;
     width: 0;
     height: 2px;
-    background: white;
+    background: rgb(91,15,24);
     transition: .3s;
 
 }
@@ -59,3 +70,161 @@
     margin-left: -35px;
 
 }
+
+body{
+    background-color: rgb(91 15 24 );
+}
+.text{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-40%);
+    color: white;
+}
+#slide{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI light', Tahoma;
+    width: 400px;
+    margin: 0 auto;
+}
+img{
+    width:1521px;
+    height: 100%;   
+}
+
+
+.slide{
+    display: none;
+    width:100% ;
+    height: 100%;
+
+
+}
+.slide img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
+}
+/*cover*/
+.slide .text1{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 500px;
+    z-index: 2;
+    font-family: 'Times New Roman', Times, serif;
+   
+    
+}
+
+.slide .text1 h1{
+    font-size: 70px;
+    margin-bottom: 12px;
+}
+.slide .text1 p{
+    border-left: 3px solid rgb(91 15 24 );
+    font-size: 22px;
+    color: #e0e0e0;
+    padding-left: 8px;
+
+    
+
+}
+.slide .text1 #stili{
+    color:rgb(91 15 24 );
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+    
+    
+}
+/*photo2nd3*/
+.slide .text{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 500px;
+    z-index: 2;
+    font-family: 'Times New Roman', Times, serif;
+}
+.slide .text h1{
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+.slide .text p{
+    border-left: 3px solid rgb(91 15 24 );
+    font-size: 22px;
+    color: #e0e0e0;
+    padding-left: 8px;  
+
+}
+.next-btn {
+    position: absolute;
+    top: 50%;
+    right: 25px;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.433);
+    color: white;
+    border: none;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 3;
+    transition: background 0.3s;
+}
+
+.next-btn:hover {
+    background: rgba(91, 15, 24, 0.85);
+}
+
+.butonat{
+    display: flex;
+    gap: 15px;
+
+}
+.login{
+    background-color: rgb(91 15 24 );
+    color: white;
+    border: 3px solid rgb(91 15 24 );
+    border-radius: 30px;
+    font-size: 18px;
+    padding: 10px;
+    width: 150px;
+}
+.login:hover{
+   
+     box-shadow:  0 0 15px white;;
+}
+ .register  {
+   font-size: 15px;
+   background-color: rgba(0, 0, 0, 0.447);
+   color: white;
+   border: 3px solid rgb(91 15 24 );
+   font-size: 18px;
+   padding: 10px;
+   width: 150px;
+   border-radius: 30px;
+
+}
+.register:hover{
+    
+    box-shadow:  0 0 15px white;
+}
+
+
+
+
+
+
+
+
+
