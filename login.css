@@ -10,12 +10,31 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: url(bg2.jpg);
+    background: #ffffffc9(240, 240, 214);
     background-size: 100% auto;
     flex-direction: column;
     background-attachment: scroll;
  
     
+}
+.header{
+    position: fixed;
+    width: 100%;
+    padding: 10px 100px;
+    background-color: rgb(27, 23, 23);
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    top: 0;
+    left: 0;
+   
+}
+.logo img{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    margin-left:-70px;
+
 }
 
 .login{
@@ -27,7 +46,7 @@ body{
     border-radius: 15px;
     padding:50px 40px ;
     flex-direction: column;
-    margin: 50px auto
+    margin: 120px auto
     
 }
 
@@ -108,7 +127,7 @@ body{
 .login-link p a:hover{
     text-decoration: underline;
 }
-
+/*Footer*/
 *{
     margin: 0;
     padding: 0;
@@ -121,7 +140,7 @@ body{
 footer{
     background-color:rgb(27, 23, 23) ;
     padding-top: 50px;
-    margin-top: 140px;
+    margin-top: 25px;
     width: 100%;
     justify-content: space-between;
 }
