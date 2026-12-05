@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+
+.header{
+    position: fixed;
+    width: 100%;
+    padding: 10px 100px;
+    background-color: rgba(1, 1, 1, 0.29);
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    top: 0;
+    left: 0;
+   
+}
+.logo{
+    font-size: 30px;
+    color: rgba(0, 0, 0, 0.244);
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: -35px;
+
+}
+.navbar a{
+    position: relative;
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 40px;
+    
+   
+   
+}
+.navbar{
+  display: relative;
+  justify-content: center; 
+  align-items: center;     
+  gap: 30px;               
+  padding: 16px 0;
+
+}
+
+
+.navbar a::before{
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: rgb(91,15,24);
+    transition: .3s;
+
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+
+.logo img{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    margin-left: -35px;
+
+}
+
+
+
+/*.background img{
+   width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
+}
+*/
+
+.background .text{
+  /*position: absolute;
+    
+    left: 5%;
+    transform: translateY(-40%);*/
+    margin-top:5%;
+    color: white;
+    border: 1px solid rgb(91,15,24);
+    padding: 20px;
+    box-shadow: 0 0 10px rgb(91,15,24);
+    background-color: rgba(0, 0, 0, 0.508);
+    
+}
+
+.background .text h1{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgb(91,15,24);
+  margin-left: 8%;
+  
+
+}
+.background .text p:first-child{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.367);
+    text-align: left;
+    margin-left: 8%;
+    margin-right: 8%;
+
+}
+.background .text p{
+  font-family: 'Times New Roman', Times, serif;
+  margin-left: 8%;
+  margin-right: 8%;
+}
+.background .text h3{
+  font-family: 'Times New Roman', Times, serif;
+  margin-left: 8%;
+  color: rgb(91,15,24);
+}
+.funksionimi{
+  display: flex;
+}
