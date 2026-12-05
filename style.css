@@ -111,7 +111,7 @@ img{
 /*cover*/
 .slide .text1{
     position: absolute;
-    top: 45%;
+    top: 50%;
     left: 5%;
     transform: translateY(-50%);
     color: white;
@@ -277,25 +277,27 @@ img{
 }
 
 .psene{
-    margin-left: 6%;
+    
     border: none;
     background-color: rgba(0, 0, 0, 0.049);
     padding: 20px;
-    margin-right: 52%;
-    border-radius: 40px;
-    padding-left: 2%;
+
 }
 .psene p:first-child{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 15px;
     color: rgba(91, 15, 24, 0.377);
     text-align: left;
-    
+    margin-left: 8%;
    
 }
 .psene h1{
     text-align: left;
     font-family: 'Times New Roman', Times, serif;
     color: rgb(91 15 24 );
+    margin-left: 8%;
+}
+.psene p:last-child{
+    margin-left: 8%;
 }
 
