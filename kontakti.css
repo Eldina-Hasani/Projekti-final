@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+.header{
+    position: fixed;
+    width: 100%;
+    padding: 10px 100px;
+    background-color: rgba(27,23,23);
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    top: 0;
+    left: 0;
+   
+}
+.logo{
+    font-size: 30px;
+    color: rgba(0, 0, 0, 0.244);
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: -35px;
+
+}
+.navbar a{
+    position: relative;
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 40px;
+   
+}
+.navbar{
+  display: relative;
+  justify-content: center; 
+  align-items: center;     
+  gap: 30px;               
+  padding: 16px 0;
+
+}
+
+.navbar a::before{
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: rgb(91,15,24);
+    transition: .3s;
+
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+
+.logo img{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    margin-left:-35px;
+
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.bg {
+    position: relative;
+    margin-top: 77px; 
+    width: 100%;
+    min-height: 250px;
+    padding: 30px 20px;
+    background-color: rgba(91, 15, 24, 0.803);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+}
+
+
+.bg h1{
+  font-size: 70px;
+    margin-bottom: 12px;
+    color: white;
+}
+.bg p{
+    border-left: 3px solid rgb(91 15 24 );
+    font-size: 22px;
+    color: #e0e0e0;
+    padding-left: 8px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.contact {
+    width: 100%;
+    max-width: 500px;
+    margin: 40px 0 60px 40px;
+    box-sizing: border-box;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    padding: 35px;
+    background: rgba(0, 0, 0, 0.244);
+    color: white;
+    border-radius: 15px;
+    box-sizing: border-box;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+
+.contact h1 {
+    font-size: 35px;
+    text-align: left;
+    margin: 0 0 10px;
+    color: rgb(91, 15, 24);
+}
+
+.contact .contact-l {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    width: 100%;
+}
+
+.contact .contact-l .input-box {
+    flex: 1;
+    min-width: 0;
+    height: 60px;
+    margin: 0;
+}
+
+.contact form > .input-box {
+    width: 100%;
+    height: 60px;
+    margin: 0;
+}
+
+.contact .input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(91, 15, 24, 0.803);
+    border-radius: 30px;
+    font-size: 15px;
+    color: rgb(91, 15, 24);
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.contact .input-box input::placeholder {
+    color: rgb(91, 15, 24);
+}
+
+.contact .message-box {
+    width: 100%;
+    height: 130px;
+}
+
+.contact .message-box textarea {
+    width: 100%;
+    height: 100%;
+    text-align: left;
+    background: transparent;
+    border: 2px solid rgba(91, 15, 24, 0.803);
+    border-radius: 25px;
+    font-size: 15px;
+    color: rgb(91, 15, 24);
+    padding: 20px 25px;
+    box-sizing: border-box;
+}
+
+.contact .message-box textarea::placeholder {
+    color: rgb(91, 15, 24);
+}
+.contact .buton {
+    width: 100%;
+    height: 55px;
+
+    background: rgb(91, 15, 24);
+    border: none;
+    border-radius: 40px;
+
+    font-size: 17px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.contact .buton:hover {
+    background: rgb(91,15,24,0.803);
+}
