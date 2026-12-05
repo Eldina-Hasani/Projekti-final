@@ -71,9 +71,7 @@
 
 }
 
-body{
-    background-color: rgb(91 15 24 );
-}
+
 .text{
     position: absolute;
     top: 50%;
@@ -113,7 +111,7 @@ img{
 /*cover*/
 .slide .text1{
     position: absolute;
-    top: 50%;
+    top: 45%;
     left: 5%;
     transform: translateY(-50%);
     color: white;
@@ -145,7 +143,7 @@ img{
 /*photo2nd3*/
 .slide .text{
     position: absolute;
-    top: 50%;
+    top: 35%;
     left: 5%;
     transform: translateY(-50%);
     color: white;
@@ -198,10 +196,11 @@ img{
     font-size: 18px;
     padding: 10px;
     width: 150px;
+    cursor: pointer;
 }
 .login:hover{
    
-     box-shadow:  0 0 15px white;;
+     box-shadow:  0 0 15px black;
 }
  .register  {
    font-size: 15px;
@@ -212,11 +211,12 @@ img{
    padding: 10px;
    width: 150px;
    border-radius: 30px;
+   cursor: pointer;
 
 }
 .register:hover{
     
-    box-shadow:  0 0 15px white;
+    box-shadow:  0 0 15px  rgb(91 15 24 );
 }
 
 
