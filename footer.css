@@ -14,11 +14,9 @@ footer{
     font-size: 15px;
     color: white;
 
-
-
     background-color:rgb(27, 23, 23) ;
     padding-top: 50px;
-    margin-top: 140px;
+    margin-top: 50px;
     width: 100%;
     justify-content: space-between;
 }
