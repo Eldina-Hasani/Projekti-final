@@ -281,6 +281,7 @@ img{
     border: none;
     background-color: rgba(0, 0, 0, 0.049);
     padding: 20px;
+    
 
 }
 .psene p:first-child{
@@ -297,8 +298,17 @@ img{
     color: rgb(91 15 24 );
     margin-left: 8%;
 }
-.psene p:last-child{
+.psene #last-kid{
     margin-left: 8%;
     font-size: 17px;
 }
 
+.psene a button{
+    padding: 5px;
+    margin-left: 8%;
+    border: none;
+    text-decoration: underline;
+    font-size:15px;
+    color: black;
+    cursor: pointer;
+}
