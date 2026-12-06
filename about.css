@@ -82,18 +82,18 @@
     display: block;
 }
 */
-
+/*
 .background .text{
-  /*position: absolute;
+  --position: absolute;
     
     left: 5%;
-    transform: translateY(-40%);*/
+ --   transform: translateY(-40%);
     margin-top:5%;
-    color: white;
-    border: 1px solid rgb(91,15,24);
+    color: black;
+   -- border: 1px solid rgb(91,15,24);
     padding: 20px;
-    box-shadow: 0 0 10px rgb(91,15,24);
-    background-color: rgba(0, 0, 0, 0.508);
+   -- box-shadow: 0 0 10px rgb(91,15,24);
+    background-color: rgba(255, 255, 255, 0.712);
     
 }
 
@@ -126,3 +126,242 @@
 .funksionimi{
   display: flex;
 }
+
+
+.text img{
+  height: 300px;
+  width: 390px;
+  margin-left: 55%;
+  display: flex;
+  transform: translateY(-125%);
+  border-radius: 30px;
+  
+}
+#second{
+    height: 300px;
+  width: 410px;
+  margin-left: 70%;
+  display: flex;
+  transform: translateY(-145%);
+  border-radius: 30px;
+}
+  */
+  body{
+    background-color: rgb(91,15,24);
+  }
+.rrethne{
+ background-color: rgba(67, 11, 18, 0.342);
+}
+.rrethne h1{
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+  margin-left: 6%;
+  
+}
+  .rrethne p{
+ 
+  
+  color: gray;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-left: 6%;
+  margin-top: 6%;
+  font-size: 15px;
+  }
+.first{
+  display: flex;
+  background-color: rgba(67, 11, 18, 0.342);
+  
+  padding-bottom: 40px;
+}
+  .first p{
+  margin-left: 6%;
+  margin-top:2%;
+  color: white;
+  
+   
+ 
+  }
+
+  
+  #epara{
+   margin-left: 12%;
+  
+ }
+  .first img{
+    width: 330px;
+    height: 400px;
+    /*transform: translateY(-50%);*/
+   
+    margin-top: 2%;
+    display: flex;
+    box-shadow: 0 0 10px rgb(255, 255, 255); 
+  }
+
+  .pjesa1{
+    background-color: rgba(67, 11, 18, 0.342);
+  }
+.pjesa1 h1{
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  margin-left: 6%;
+}
+.pjesa1 p{
+  color: gray;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-left: 6%;
+  font-size: 15px;
+}
+  /*funksioni1*/
+
+
+  .funksioni
+  {
+    display: flex;
+   
+    padding-bottom: 50px;
+    padding-top: 50px;
+    background-color: rgba(67, 11, 18, 0.342);
+  }
+ .funksioni1{
+
+  border: 10px solid rgba(185,185,185,0.988);
+  background-color: rgba(185, 185, 185, 0.988);
+  margin-left: 5.5%;
+  border-radius: 30px;
+  width: 200px;
+  height: 350px;
+ 
+
+ }
+ .funksioni1 h1
+ {
+  font-size: 60px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: gray;
+   
+ }
+ .funksioni1 p{text-align: center;}
+ .funksioni1 h5{text-align: center;}
+
+ /*funksioni2*/
+
+ .funksioni2{
+
+  border: 10px solid rgba(185,185,185,0.988);
+  background-color: rgba(185, 185, 185, 0.988);
+  margin-left: 2%;
+  border-radius: 30px;
+  width: 200px;
+  height: 350px;
+ 
+
+ }
+ .funksioni2 h1
+ {
+  font-size: 60px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: gray;
+   
+ }
+ .funksioni2 p{text-align: center;}
+ .funksioni2 h5{text-align: center;}
+
+  
+ /*funksioni3*/
+
+ .funksioni3{
+
+  border: 10px solid rgba(185,185,185,0.988);
+  background-color: rgba(185, 185, 185, 0.988);
+  margin-left: 2%;
+  border-radius: 30px;
+  width: 200px;
+  height: 350px;
+ 
+
+ }
+ .funksioni3 h1
+ {
+  font-size: 60px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: gray;
+   
+ }
+ .funksioni3 p{text-align: center;}
+ .funksioni3 h5{text-align: center;}
+
+  
+ /*funksioni4*/
+
+ .funksioni4{
+
+  border: 10px solid rgba(185,185,185,0.988);
+  background-color: rgba(185, 185, 185, 0.988);
+  margin-left: 2%;
+  border-radius: 30px;
+  width: 200px;
+  height: 350px;
+ 
+
+ }
+ .funksioni4 h1
+ {
+  font-size: 60px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: gray;
+   
+ }
+ .funksioni4 p{text-align: center;}
+ .funksioni4 h5{text-align: center;}
+
+ /*funksioni5*/
+
+ .funksioni5{
+
+  border: 10px solid rgba(185,185,185,0.988);
+  background-color: rgba(185, 185, 185, 0.988);
+  margin-left: 2%;
+  border-radius: 30px;
+  width: 200px;
+  height: 350px;
+ 
+
+ }
+ .funksioni5 h1
+ {
+  font-size: 60px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: gray;
+   
+ }
+ .funksioni5 p{text-align: center;}
+ .funksioni5 h5{text-align: center;}
+
+ /*funksioni6*/
+
+ .funksioni6{
+
+  border: 10px solid rgba(185,185,185,0.988);
+  background-color: rgba(185, 185, 185, 0.988);
+  margin-left: 2%;
+  border-radius: 30px;
+  width: 200px;
+  height: 350px;
+ 
+
+ }
+ .funksioni6 h1
+ {
+  font-size: 60px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: gray;
+   
+ }
+ .funksioni6 p{text-align: center;}
+ .funksioni6 h5{text-align: center;}
