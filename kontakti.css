@@ -106,10 +106,13 @@
 
 
 .contact {
+    display: flex;
     width: 100%;
-    max-width: 500px;
+    max-width: 600px;
     margin: 40px 0 60px 40px;
     box-sizing: border-box;
+    background: rgba(27, 23, 23, 0.803);
+    border-radius: 15px;
 }
 
 .contact form {
@@ -118,21 +121,27 @@
     gap: 20px;
     width: 100%;
     padding: 35px;
-    background: rgba(0, 0, 0, 0.244);
+    background: transparent;
+    border: 2px solid rgba(255,255,255, .2);
     color: white;
     border-radius: 15px;
     box-sizing: border-box;
-    margin-top: 80px;
-    margin-left: 50px;
+   
 }
 
 .contact h1 {
     font-size: 35px;
     text-align: left;
     margin: 0 0 10px;
-    color: rgb(91, 15, 24);
+    color:#fff;
+    margin-bottom:-5px;
 }
-
+.contact hr{
+    border: none;
+    height: 2px;
+    background-color: rgb(91, 15, 24);
+    width: 250px;
+}
 .contact .contact-l {
     display: flex;
     flex-direction: row;
@@ -157,16 +166,16 @@
     width: 100%;
     height: 100%;
     background: transparent;
-    border: 2px solid rgba(91, 15, 24, 0.803);
+    border: 2px solid rgba(255,255,255, .2);
     border-radius: 30px;
     font-size: 15px;
-    color: rgb(91, 15, 24);
+    color:#fff;
     padding: 0 20px;
     box-sizing: border-box;
 }
 
 .contact .input-box input::placeholder {
-    color: rgb(91, 15, 24);
+    color: #fff;
 }
 
 .contact .message-box {
@@ -179,25 +188,23 @@
     height: 100%;
     text-align: left;
     background: transparent;
-    border: 2px solid rgba(91, 15, 24, 0.803);
+    border: 2px solid rgba(255,255,255, .2);
     border-radius: 25px;
     font-size: 15px;
-    color: rgb(91, 15, 24);
+    color: #fff;
     padding: 20px 25px;
     box-sizing: border-box;
 }
 
 .contact .message-box textarea::placeholder {
-    color: rgb(91, 15, 24);
+    color: #fff;
 }
 .contact .buton {
     width: 100%;
     height: 55px;
-
     background: rgb(91, 15, 24);
     border: none;
     border-radius: 40px;
-
     font-size: 17px;
     font-weight: 600;
     color: white;

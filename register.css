@@ -3,6 +3,62 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Times New Roman', Times, serif;
+    
+}
+.header{
+    position: fixed;
+    width: 100%;
+    padding: 10px 100px;
+    background-color: rgba(27, 23, 23);
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    top: 0;
+    left: 0;
+   
+}
+.logo img{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    margin-left:-70px;
+
+}
+.navbar a{
+    position: relative;
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 40px;
+    
+   
+   
+}
+.navbar{
+  display: relative;
+  justify-content: center; 
+  align-items: center;     
+  gap: 30px;               
+  padding: 16px 0;
+
+}
+
+
+.navbar a::before{
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: rgb(91,15,24);
+    transition: .3s;
+
+}
+
+.navbar a:hover::before{
+    width: 100%;
 }
 
 body{
@@ -10,7 +66,7 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: url(bg2.jpg);
+     background: #ffffffc9(240, 240, 214);
     background-size: 100% auto;
     flex-direction: column;
     background-attachment: scroll;
@@ -27,8 +83,12 @@ body{
     border-radius: 15px;
     padding:50px 40px ;
     flex-direction: column;
-    margin: 50px auto
+    margin: 120px auto
     
+}
+hr{
+    width: 15px;
+    color: rgb(91,15,24);
 }
 
 .register h1{
