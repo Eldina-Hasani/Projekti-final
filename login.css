@@ -15,6 +15,8 @@
     align-items: left;
     top: 0;
     left: 0;
+    z-index: 100;
+
    
 }
 .logo img{
@@ -65,7 +67,7 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: #ffffffc9(240, 240, 214);
+    background: rgba(0,0,0,0.049);
     background-size: 100% auto;
     flex-direction: column;
     background-attachment: scroll;
@@ -91,7 +93,13 @@ body{
     font-size: 35px;
     text-align: center;
 }
-
+.login hr{
+    border: none;
+    height: 2px;
+    background-color: rgb(91, 15, 24);
+    width: 105px;
+    margin-left: 115px;
+}
 .login .input-box{
     position: relative;
     width: 100%;
@@ -102,16 +110,16 @@ body{
 .input-box input{
     width: 100%;
     height: 100%;
-    background: transparent;
-    border-radius: 40px;
+    background:  #ffffffc9(240, 240, 214);
+    border-radius: 20px;
     border: 2px solid rgba(255,255,255, .2);
     font-size: 15px;
-    color: #fff;
+    color:rgba(27, 23, 23);
     padding: 20px 45px 20px 20px;
 }
 
 .input-box input::placeholder{
-    color: #fff;
+    color:rgba(27, 23, 23);
 }
 .login .remember-forgot{
     display: flex;
@@ -141,7 +149,7 @@ body{
     background: rgb(91,15,24,0.803);
     border: none;
     outline: none;
-    border-radius: 40px;
+    border-radius: 20px;
     box-shadow: 0 0 10px rgba(0, 0, 0, .1);
     font-size: 17px;
     font-weight: 600;
