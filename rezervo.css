@@ -130,7 +130,7 @@ select,input{
 h1{
     color: rgb(91,15,24);
     background-color: rgb(91,15,24);
-    padding-top: 50px;
+    padding-top: 42px;
 }
 
 /*kutia2*/
@@ -149,4 +149,57 @@ textarea {
 span {
     font-weight: normal;
     color: gray;
+}
+
+/*kutia3*/
+.pagesa {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.pagesa label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+}
+
+.pagesa input {
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+}
+
+
+.kushtet {
+    margin-top: 20px;
+}
+
+.kushtet label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+}
+
+.kushtet input {
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+}
+.kushtet button{
+    background-color: rgb(91,15,24);
+    border-radius: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+    color: white;
+    width: 100%;
+    border:none ;
+    
+
+}
+.kushtet button:hover{
+     box-shadow:  0 0 10px black;
 }
