@@ -81,17 +81,18 @@ body{
     width:415px;
     height: auto;
     color: #fff;
-    background: rgba(27, 23, 23, 0.803) ;
+    background:rgba(0,0,0,0.15) ;
     border-radius: 15px;
     padding:50px 40px ;
     flex-direction: column;
-    margin: 120px auto
+    margin: 150px 0 90px 0;
     
 }
 
 .login h1{
     font-size: 35px;
     text-align: center;
+    color:rgba(27, 23, 23);
 }
 .login hr{
     border: none;
@@ -126,16 +127,17 @@ body{
     justify-content: space-between;
     font-size: 14px ;
     margin: -15px 0 15px;
+    color: rgba(27, 23, 23);
 }
 
 .remember-forgot label input{
-    accent-color: #fff;
+    accent-color: rgba(27, 23, 23);
     margin-right: 3px;
 
 }
 
 .remember-forgot a{
-    color:#fff;
+    color:rgba(27, 23, 23);
     text-decoration: none;
 }
 
@@ -146,7 +148,7 @@ body{
 .login .buton{
     width: 100%;
     height: 45px;
-    background: rgb(91,15,24,0.803);
+    background: rgb(91,15,24);
     border: none;
     outline: none;
     border-radius: 20px;
@@ -162,9 +164,10 @@ body{
     font-size: 14px;
     text-align:center;
     margin-top: 20px;
+    color: rgba(27, 23, 23);
 }
 .login-link p a{
-    color: #fff;
+    color:rgba(27, 23, 23);
     text-decoration: none;
     font-weight: 600;
     
