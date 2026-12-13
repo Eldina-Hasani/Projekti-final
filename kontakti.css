@@ -92,9 +92,10 @@
 
 
 .bg h1{
-  font-size: 70px;
+    font-size: 70px;
     margin-bottom: 12px;
     color: white;
+   
 }
 .bg p{
     border-left: 3px solid rgb(91 15 24 );
@@ -104,12 +105,14 @@
     font-family: 'Times New Roman', Times, serif;
 }
 
-
+body{
+    background: rgba(0,0,0,0.049);
+}
 .contact {
     display: flex;
     width: 100%;
     max-width: 600px;
-    margin: 40px 0 60px 40px;
+    margin: 40px 0 60px 70px;
     box-sizing: border-box;
     background: rgba(27, 23, 23, 0.803);
     border-radius: 15px;
@@ -165,17 +168,17 @@
 .contact .input-box input {
     width: 100%;
     height: 100%;
-    background: transparent;
+    background: #ffffffc9(240, 240, 214);
     border: 2px solid rgba(255,255,255, .2);
-    border-radius: 30px;
+    border-radius: 20px;
     font-size: 15px;
-    color:#fff;
+    color:rgba(27, 23, 23);
     padding: 0 20px;
     box-sizing: border-box;
 }
 
 .contact .input-box input::placeholder {
-    color: #fff;
+    color: rgba(27, 23, 23);
 }
 
 .contact .message-box {
@@ -187,24 +190,24 @@
     width: 100%;
     height: 100%;
     text-align: left;
-    background: transparent;
+    background: #ffffffc9(240, 240, 214);
     border: 2px solid rgba(255,255,255, .2);
-    border-radius: 25px;
+    border-radius: 20px;
     font-size: 15px;
-    color: #fff;
+    color: rgba(27, 23, 23);
     padding: 20px 25px;
     box-sizing: border-box;
 }
 
 .contact .message-box textarea::placeholder {
-    color: #fff;
+    color: rgba(27, 23, 23);
 }
 .contact .buton {
     width: 100%;
     height: 55px;
     background: rgb(91, 15, 24);
     border: none;
-    border-radius: 40px;
+    border-radius: 20px;
     font-size: 17px;
     font-weight: 600;
     color: white;
@@ -213,4 +216,37 @@
 
 .contact .buton:hover {
     background: rgb(91,15,24,0.803);
+}
+
+.contact-s{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 500px;
+    margin: -594px 40px 180px 900px;
+    padding: 20px;
+
+    
+}
+.contact-info{
+    flex:1;
+    width: 50%;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+.info-box {
+    padding: 15px 0;
+    border-bottom: 1px solid rgb(91,15,24);
+}
+
+.info-box h3 {
+    color: #292929;
+    font-size: 18px;
+}
+
+.info-box p {
+    color: #777;
 }
