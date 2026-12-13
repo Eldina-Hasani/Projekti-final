@@ -109,11 +109,7 @@
 }
 
 
-.titulli h1{
-    background-color: rgb(91,15,24);
-    color: rgb(91,15,24);
-    margin-top: 45px;
-}
+
 #first{
     margin-left: 8%;
 }
@@ -121,12 +117,47 @@
 
 /*------------*/
 
-
+.titulli h1{
+    background-color: rgb(91,15,24);
+    color: rgb(91,15,24);
+    padding-top: 45px;
+    margin-bottom: 20px;
+}
+.but{
+    display: flex;
+    gap: 20px;
+}
+.but a
+{
+    color: rgb(255, 255, 255);
+    background: rgba(0, 0, 0, 0.203);
+    border:2px solid rgba(91, 15, 24, 0.097);
+    padding: 8px 20px 8px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    
+}
+.but a:hover{
+    border: 2px solid rgb(91 15 24 );
+}
+.but #epara{
+    margin-left:13% ;
+    background: rgb(91 15 24 );
+    border:2px solid rgb(91,15,24);
+    color:white;
+}
 
 .veturat {
     display: inline-flex;
     gap: 40px;
     width: 100%;
+    
+     border: none;
+    background-color: rgba(0, 0, 0, 0.049);
+    padding: 20px;
 
    /* flex-wrap: wrap;*/
 }
@@ -248,7 +279,7 @@
 
 
 
-button {
+ button {
     background-color:rgb(91,15,24);
     color: white;
     border: none;
