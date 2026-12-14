@@ -321,11 +321,13 @@ img{
 
 
 #viideo {
-    width: 550px;
+    width: 600px;
     height: 350px;
     object-fit: cover;
     border-radius: 30px;
     margin-left: 55%;
     transform: translateY(-80%);
     margin-bottom: -280px;
+    object-position: center 60%;
+  
 }
