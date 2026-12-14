@@ -80,7 +80,7 @@ body{
     width:450px;
     height: auto;
     color: #fff;
-    background: rgba(0,0,0,0.15) ;
+    background: rgba(128, 128, 128, 0.16) ;
     border-radius: 15px;
     padding:50px 40px ;
     flex-direction: column;
