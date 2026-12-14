@@ -76,8 +76,14 @@
 
 
 .kategorite{
-    overflow: hidden;
-   background-color: rgba(0, 0, 0, 0.049);
+   padding-top: 110px;
+   overflow: hidden;
+   background-color:  rgb(91 15 24 );
+   
+}
+.kategorite a{
+    text-decoration: none;
+    
 }
 
 .kategorite img{
@@ -86,6 +92,9 @@
     align-items: center; 
     transition: transform 0.8s ease ;
     margin: 10px;
+     
+    
+    object-fit: contain;
     
 }
 
@@ -96,16 +105,17 @@
 .kategorite h1{
     text-align: left;
     font-family: 'Times New Roman', Times, serif;
-    color: rgb(91 15 24 );
-    margin-left: 8%;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.049);
     
 }
 .kategorite p{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 15px;
-    color: rgba(91, 15, 24, 0.377);
-    text-align: left;
-    margin-left: 8%;
+    color: rgba(176, 173, 173, 0.255);
+    text-align: center;
+    
 }
 
 
@@ -115,14 +125,15 @@
 }
 
 
-/*------------*/
+/*----------
 
 .titulli h1{
     background-color: rgb(91,15,24);
     color: rgb(91,15,24);
-    padding-top: 45px;
+    padding-top: 150px;
     margin-bottom: 20px;
-}
+}--*/
+
 .but{
     display: flex;
     gap: 20px;
@@ -144,12 +155,12 @@
     
 }
 .but a:hover{
-    border: 2px solid rgb(91 15 24 );
+    border: 2px solid rgb(255, 255, 255);
 }
 .but #epara{
-    margin-left:13% ;
-    background: rgb(91 15 24 );
-    border:2px solid rgb(91,15,24);
+    margin-left:33% ;
+    background: rgba(0, 0, 0, 0.203);
+    border:2px solid rgb(255, 255, 255);
     color:white;
 }
 
@@ -159,13 +170,14 @@
     width: 100%;
     
      border: none;
-    background-color: rgba(0, 0, 0, 0.049);
+  /*  background-color: rgba(0, 0, 0, 0.049);*/
     padding: 20px;
-
+    
    /* flex-wrap: wrap;*/
 }
 .veturat #first{
-    margin-left: 12%;
+    margin-left: 11%;
+
 }
 .vetura2 {
     display: inline-flex;
@@ -182,6 +194,7 @@
     gap: 40px;
     width: 100%;
     margin-top: 40px;
+    margin-bottom: 20px;
 }
 .vetura3 #first{
     margin-left: 12%;
@@ -194,8 +207,9 @@
     background-color: white;
     padding: 20px;
     border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.267);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.323);
     box-sizing: border-box;
+   
 }
 
 
@@ -266,9 +280,6 @@
     align-items: center;
 }
 
-
-
-
 .cmimi strong {
     font-size: 28px;
     color:rgb(91 15 24 );
@@ -299,4 +310,41 @@ button:hover {
 
 .majtas {
     width: 70%;
+}
+
+.pytja{
+    box-shadow: 0 0 5px gray;
+    border-radius: 15px;
+    margin-left: 9%;
+    margin-right: 10%;
+    padding-top: 38px;
+    
+   
+}
+.pytja h3{
+    margin-left: 3%;
+    color: rgb(91 15 24 );
+    font-size: 20px;
+}
+.pytja p{
+    margin-left: 3%;
+    font-size: 17px;
+}
+
+.pytja button {
+    background-color:rgb(91,15,24);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 88%;
+    transform: translateY(-90%);
+    
+}
+
+.pytja button:hover {
+    background-color:rgb(48, 8, 13);
 }
