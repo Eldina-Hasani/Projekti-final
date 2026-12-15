@@ -44,3 +44,23 @@ function ndrroMeKlik() {
     //clearInterval(timer);
     //timer = setInterval(ndrroImg, 4000);
 }
+
+
+
+
+const video = document.getElementById("myVideo");
+
+const observer = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) {
+        video.muted = true;
+        video.play().catch(error => {
+            console.log("Video nuk u nis:", error);
+        });
+    } else {
+        video.pause();
+    }
+}, {
+    threshold: 0.3
+});
+
+observer.observe(video);
