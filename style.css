@@ -290,6 +290,7 @@ img{
     color: rgba(91, 15, 24, 0.377);
     text-align: left;
     margin-left: 8%;
+    margin-top: 3%;
    
 }
 .psene h1{
@@ -297,10 +298,12 @@ img{
     font-family: 'Times New Roman', Times, serif;
     color: rgb(91 15 24 );
     margin-left: 8%;
+
 }
 .psene #last-kid{
     margin-left: 8%;
     font-size: 17px;
+    color: rgb(91 15 24 );
 }
 
 .psene a button{
@@ -311,4 +314,18 @@ img{
     font-size:15px;
     color: black;
     cursor: pointer;
+}
+
+
+
+
+
+#viideo {
+    width: 550px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+    margin-left: 55%;
+    transform: translateY(-80%);
+    margin-bottom: -280px;
 }
