@@ -37,12 +37,12 @@ function ndrroImg() {
 }
 
 window.addEventListener("load", shfaqSlide);
-//var timer = setInterval(ndrroImg, 4000);
+    var timer = setInterval(ndrroImg, 4000);
 
 function ndrroMeKlik() {
     ndrroImg();
-    //clearInterval(timer);
-    //timer = setInterval(ndrroImg, 4000);
+    clearInterval(timer);
+    timer = setInterval(ndrroImg, 4000);
 }
 
 
